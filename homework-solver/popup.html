@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<!-- API Key Setup -->
+<div id="setup" class="screen hidden">
+  <div class="setup-box">
+    <div class="setup-title">Physics Solver</div>
+    <p class="setup-desc">Enter your Anthropic (Claude) API key to get started.</p>
+    <input id="key-input" type="password" placeholder="sk-ant-api03-...">
+    <div id="key-error" class="error-text hidden"></div>
+    <button id="key-save">Save Key</button>
+    <p class="setup-hint">Your key is stored locally and never shared.</p>
+  </div>
+</div>
+
+<!-- Main Chat UI -->
+<div id="main" class="screen hidden">
+  <header>
+    <span class="brand">Physics Solver</span>
+    <div class="header-right">
+      <button id="settings-btn" class="icon-btn" title="Change API key">&#9881;</button>
+      <button id="solve-btn">Solve</button>
+    </div>
+  </header>
+
+  <div id="messages">
+    <div class="msg ai intro">
+      Click <b>Solve</b> to scan this Mastering Physics page and answer all questions.
+    </div>
+  </div>
+
+  <div id="input-row">
+    <input id="chat-input" type="text" placeholder="Ask a follow-up question...">
+    <button id="send-btn">&#8594;</button>
+  </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
